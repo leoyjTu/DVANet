@@ -1,7 +1,7 @@
 <h1 align="center">DVANet: Degradation-aware Visual-prior Alignment Network for Image Restoration</h1>
 
 <p align="center">
-  <a href="https://github.com/leoyjTu">Yanjie Tu</a><sup>1</sup>,
+  <a href="https://scholar.google.com/citations?user=4vtRInUAAAAJ&hl=en">Yanjie Tu</a><sup>1</sup>,
   <a href="https://scholar.google.com/citations?user=BSGy3foAAAAJ&hl=en">Qingsen Yan</a><sup>1,2,*</sup>,
   <a href="https://scholar.google.com/citations?user=5apnc_UAAAAJ&hl=en&oi=ao">Axi Niu</a><sup>1</sup>,
   <a href="https://scholar.google.com/citations?user=BNkFUbsAAAAJ&hl=en">Tao Hu</a><sup>1</sup>,
