@@ -13,6 +13,7 @@
   <sup>1</sup>Northwestern Polytechnical University&emsp;
   <sup>2</sup>Shenzhen Research Institute of Northwestern Polytechnical University&emsp;
   <sup>3</sup>University of Macau<br>
+  <sup>*</sup>Corresponding Author
 </p>
 
 <p align="center">
@@ -20,17 +21,6 @@
   <a href="https://huggingface.co/YanjieTu/DVANet"><img src="https://img.shields.io/badge/🤗%20Hugging%20Face-Model-FFD21E?style=flat"></a>
   <a href="https://github.com/leoyjTu/DVANet/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-76B900?style=flat"></a>
   <a href="https://github.com/leoyjTu/DVANet/stargazers"><img src="https://img.shields.io/github/stars/leoyjTu/DVANet?style=flat&logo=github&color=4169E1"></a>
-</p>
-
-<p align="center">
-  <b>
-    <a href="#-method-overview">Overview</a> |
-    <a href="#-pre-trained-weights">Models</a> |
-    <a href="#-training">Training</a> |
-    <a href="#-evaluation">Evaluation</a> |
-    <a href="#-qualitative-results">Results</a> |
-    <a href="#-citation">Citation</a>
-  </b>
 </p>
 
 ---
