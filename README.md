@@ -10,23 +10,36 @@
 </p>
 
 <p align="center">
-  <sup>1</sup>Northwestern Polytechnical University&nbsp;&nbsp;
-  <sup>2</sup>Shenzhen Research Institute of Northwestern Polytechnical University&nbsp;&nbsp;
+  <sup>1</sup>Northwestern Polytechnical University&emsp;
+  <sup>2</sup>Shenzhen Research Institute of Northwestern Polytechnical University&emsp;
   <sup>3</sup>University of Macau<br>
   <sup>*</sup>Corresponding Author
 </p>
 
+<p align="center">
+  <a href="https://arxiv.org/abs/2606.19097"><img src="https://img.shields.io/badge/arXiv-2606.19097-B31B1B?style=flat"></a>
+  <a href="https://huggingface.co/YanjieTu/DVANet"><img src="https://img.shields.io/badge/🤗%20Hugging%20Face-Model-FFD21E?style=flat"></a>
+  <a href="https://github.com/leoyjTu/DVANet/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-76B900?style=flat"></a>
+  <a href="https://github.com/leoyjTu/DVANet/stargazers"><img src="https://img.shields.io/github/stars/leoyjTu/DVANet?style=flat&logo=github&color=4169E1"></a>
+</p>
 
 <p align="center">
-  <a href='https://arxiv.org/abs/2606.19097'><img src='https://img.shields.io/badge/Paper-arXiv-red'></a>
+  <b>
+    <a href="#-method-overview">Overview</a> |
+    <a href="#-pre-trained-weights">Models</a> |
+    <a href="#-training">Training</a> |
+    <a href="#-evaluation">Evaluation</a> |
+    <a href="#-qualitative-results">Results</a> |
+    <a href="#-citation">Citation</a>
+  </b>
 </p>
 
 ---
 
 ## 🔥 Update Log
 
-* 📢 **[2026-12-28]** Pretrained models are now available on [Hugging Face](https://huggingface.co/YanjieTu/DVANet).
-* 📢 **[2026-06-26]** Pretrained models released.
+* 📢 **[2026-12-28]** Pretrained models are now also available on [Hugging Face](https://huggingface.co/YanjieTu/DVANet).
+* 📢 **[2026-06-26]** Pretrained models released on [Baidu Netdisk](https://pan.baidu.com/s/1hNNFVSyKQCBVMf3C_kePvw?pwd=v3qg).
 * 📢 **[2026-06-13]** Code released.
 
 ## 📖 Method Overview
@@ -271,7 +284,7 @@ python metrics.py
 
 ## 💖 Acknowledgment
 
-This project is based on [Restormer](https://github.com/swz30/Restormer), [BioIR](https://github.com/c-yn/BioIR/tree/main), and [VLU-Net](https://github.com/xianggkl/VLU-Net/tree/master). We sincerely thank the authors for their excellent works.
+This project is based on [Restormer](https://github.com/swz30/Restormer), [BioIR](https://github.com/c-yn/BioIR/tree/main), [VLU-Net](https://github.com/xianggkl/VLU-Net/tree/master), and [DINOv3](https://github.com/facebookresearch/dinov3). We sincerely thank the authors for their excellent work and valuable contributions to the research community.
 
 ## 🤝🏼 Citation
 
