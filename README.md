@@ -25,8 +25,9 @@
 
 ## 🔥 Update Log
 
-* 📢 Code released.
-* 📢 Pretrained model released.
+* 📢 **[2026-12-28]** Pretrained models are now available on [Hugging Face](https://huggingface.co/YanjieTu/DVANet).
+* 📢 **[2026-06-26]** Pretrained models released.
+* 📢 **[2026-06-13]** Code released.
 
 ## 📖 Method Overview
 
@@ -62,17 +63,22 @@ pip install -r requirements.txt
 
 ## 💪 Pre-trained Weights
 
-For the DINOv3 pre-trained weight, please download it from [Baidu Netdisk](https://pan.baidu.com/s/1bqI9sWDIUGw43_mqF4JstA?pwd=4szd) (extraction code: `4szd`) and place it under `dinov3/weights/`.
+### DVANet
 
-The expected file structure is:
+Download the pretrained DVANet weights from [Hugging Face](https://huggingface.co/YanjieTu/DVANet) or [Baidu Netdisk](https://pan.baidu.com/s/1hNNFVSyKQCBVMf3C_kePvw?pwd=v3qg) (extraction code: `v3qg`).
+
+* **Single and composite degradations** — Place the `.pth` files in `Single_Composite_Degradation/pretrain_model/`.
+* **Multi-noise denoising** — Place the `.ckpt` file in `Multi_Noise_Denoising/ckpt/` and pass its path to `test.py` using `--ckpt_name`.
+
+### DINOv3
+
+Download the pretrained DINOv3 weights from [Baidu Netdisk](https://pan.baidu.com/s/1bqI9sWDIUGw43_mqF4JstA?pwd=4szd) (extraction code: `4szd`). Place the file in `dinov3/weights/` under the corresponding task directory.
 
 ```text
 dinov3/
 └── weights/
     └── dinov3_vitl16_pretrain_sat493m-eadcf0ff.pth
 ```
-
-The pre-trained model can be downloaded from [Baidu Netdisk](https://pan.baidu.com/s/1hNNFVSyKQCBVMf3C_kePvw?pwd=v3qg) using the extraction code `v3qg`. Please place the downloaded model under the `pretrain_model/` directory.
 
 ## ⬇️ Dataset Preparation
 
