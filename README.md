@@ -13,7 +13,6 @@
   <sup>1</sup>Northwestern Polytechnical University&emsp;
   <sup>2</sup>Shenzhen Research Institute of Northwestern Polytechnical University&emsp;
   <sup>3</sup>University of Macau<br>
-  <sup>*</sup>Corresponding Author
 </p>
 
 <p align="center">
